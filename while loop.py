@@ -55,3 +55,6 @@
 #        odd.add(i)
 # print("odd numbers:",odd)
 # print("even numbers :",even)
+
+for i in range(3):
+ print("hello")
